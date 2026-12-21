@@ -1,0 +1,120 @@
+THIRD-PARTY NOTICES / УВЕДОМЛЕНИЯ О СТОРОННИХ КОМПОНЕНТАХ
+=========================================================
+
+Настоящее программное обеспечение использует или включает следующие
+сторонние компоненты. Каждый компонент распространяется на условиях
+собственной лицензии; условия файла LICENSE к ним не применяются.
+
+This software uses or includes the following third-party components.
+Each component is distributed under its own license; the terms in the
+LICENSE file do not apply to these components.
+
+Компоненты / Components
+-----------------------
+
+1. Python 3.13
+   License: Python Software Foundation License Version 2
+   Copyright: Python Software Foundation and contributors
+   https://www.python.org/
+
+2. Tcl/Tk 8.6
+   License: Tcl/Tk License (BSD-style)
+   Copyright: Regents of the University of California, Sun Microsystems,
+   Scriptics Corporation, ActiveState Corporation, Apple Inc. and others
+   https://www.tcl.tk/
+
+3. PyInstaller 6.22.3
+   License: GNU GPL v2 or later with the PyInstaller bootloader exception
+   (permits building and distributing proprietary applications)
+   Copyright: PyInstaller Development Team and contributors
+   https://pyinstaller.org/
+
+4. pywin32 312
+   License: Python Software Foundation License
+   Copyright: Mark Hammond and contributors
+   https://github.com/mhammond/pywin32
+
+5. CustomTkinter 6.0.0
+   License: MIT License
+   Copyright (c) 2023 Tom Schimansky
+   https://github.com/TomSchimansky/CustomTkinter
+
+6. darkdetect 0.8.0
+   License: BSD 3-Clause License
+   Copyright (c) 2019 Alberto Sottile
+   https://github.com/albertosottile/darkdetect
+
+7. packaging 26.4
+   License: Apache License 2.0 OR BSD 2-Clause License
+   Copyright: Python Packaging Authority and contributors
+   https://github.com/pypa/packaging
+
+8. tkinterdnd2 0.7.0
+   License: MIT License
+   Copyright (c) 2020 Philippe Gagne and contributors
+   Includes tkdnd 2.10.3:
+   License: Tcl/Tk-style license
+   Copyright (c) Georgios Petasis; Mac portions (c) 2009-2014
+   Kevin Walzer / WordTech Communications LLC
+   https://github.com/Eliav2/tkinterdnd2
+
+9. msoffcrypto-tool 6.1.0
+   License: MIT License
+   Copyright (c) 2015 nolze
+   Includes derivative works from herumi/msoffice (BSD 3-Clause License),
+   Copyright (c) 2007-2015 Cybozu Labs, Inc.
+   https://github.com/nolze/msoffcrypto-tool
+
+10. olefile 0.47
+    License: BSD 2-Clause License
+    Copyright (c) 2005-2023 Philippe Lagadec
+    https://www.decalage.info/python/olefileio
+
+11. cryptography 50.0.2
+    License: Apache License 2.0 OR BSD 3-Clause License
+    Copyright: Python Cryptographic Authority and contributors
+    Bundled OpenSSL is licensed under the Apache License 2.0.
+    https://github.com/pyca/cryptography
+
+12. cffi 2.1.1
+    License: MIT-0
+    Copyright: Armin Rigo, Maciej Fijalkowski and contributors
+    https://github.com/python-cffi/cffi
+
+13. pycparser 3.12
+    License: BSD 3-Clause License
+    Copyright (c) Eli Bendersky and contributors
+    https://github.com/eliben/pycparser
+
+14. UPX (build tool, tools/upx/upx.exe)
+    License: GNU GPL v2 or later with the UPX special exception
+    Copyright (c) 1996-2026 Markus Oberhumer, Laszlo Molnar & John Reiser
+    See tools/upx/LICENSE and tools/upx/COPYING.
+    https://upx.github.io/
+
+Standard MIT License text / Стандартный текст лицензии MIT
+(применяется к компонентам с лицензией MIT / applies to components marked MIT)
+------------------------------------------------------------------------------
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Полные тексты остальных лицензий доступны в соответствующих upstream-
+дистрибутивах и по ссылкам выше.
+Full license texts of the other components are available in their upstream
+distributions and at the links above.
